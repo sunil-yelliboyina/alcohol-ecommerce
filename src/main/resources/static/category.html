@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LiquorLux — Products</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-wrapper">
+    <nav class="navbar">
+      <div class="container navbar-inner">
+        <a href="dashboard.html" class="navbar-brand">Liquor<span>Lux</span></a>
+        <ul class="navbar-nav">
+          <li><a href="dashboard.html" class="nav-link">Collections</a></li>
+          <li>
+            <a href="cart.html" class="nav-link nav-cart">
+              <svg class="cart-icon" viewBox="0 0 24 24" stroke-width="1.5">
+                <path d="M6 6h15l-1.5 9h-12z" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="9" cy="20" r="1" fill="currentColor" stroke="none"/>
+                <circle cx="18" cy="20" r="1" fill="currentColor" stroke="none"/>
+                <path d="M6 6L5 3H2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              Cart
+              <span class="cart-badge" id="cart-badge">0</span>
+            </a>
+          </li>
+          <li><button type="button" class="btn-logout" id="logout-btn">Logout</button></li>
+        </ul>
+      </div>
+    </nav>
+
+    <header class="page-header">
+      <div class="container">
+        <nav class="breadcrumb">
+          <a href="dashboard.html">Collections</a>
+          <span>/</span>
+          <span id="breadcrumb-category">Category</span>
+        </nav>
+        <h1 class="section-title" id="category-title">Loading…</h1>
+        <p class="section-subtitle">Handpicked selections from our premium inventory</p>
+      </div>
+    </header>
+
+    <section class="container">
+      <div class="products-grid" id="products-grid"></div>
+    </section>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/category.js"></script>
+</body>
+</html>

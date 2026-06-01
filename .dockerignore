@@ -1,0 +1,15 @@
+target/
+.git/
+.gitignore
+.idea/
+*.iml
+.vscode/
+.env
+*.md
+scripts/
+jenkins/
+terminals/
+assets/
+src/main/resources/static/images/_verify/
+src/main/resources/static/images/_verify2/
+src/main/resources/static/images/_pex/

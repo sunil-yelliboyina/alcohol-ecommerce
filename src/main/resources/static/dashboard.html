@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LiquorLux — Collections</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-wrapper">
+    <nav class="navbar">
+      <div class="container navbar-inner">
+        <a href="dashboard.html" class="navbar-brand">Liquor<span>Lux</span></a>
+        <ul class="navbar-nav">
+          <li><a href="dashboard.html" class="nav-link active">Collections</a></li>
+          <li>
+            <a href="cart.html" class="nav-link nav-cart">
+              <svg class="cart-icon" viewBox="0 0 24 24" stroke-width="1.5">
+                <path d="M6 6h15l-1.5 9h-12z" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="9" cy="20" r="1" fill="currentColor" stroke="none"/>
+                <circle cx="18" cy="20" r="1" fill="currentColor" stroke="none"/>
+                <path d="M6 6L5 3H2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              Cart
+              <span class="cart-badge" id="cart-badge">0</span>
+            </a>
+          </li>
+          <li><button type="button" class="btn-logout" id="logout-btn">Logout</button></li>
+        </ul>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="container">
+        <p class="hero-tagline">Curated Excellence</p>
+        <h1 class="display-title">Discover Premium Spirits</h1>
+        <p class="hero-desc">Explore our hand-selected collection of the world's finest whiskies, gins, rums, and more — delivered with uncompromising luxury.</p>
+      </div>
+    </section>
+
+    <section class="categories-section">
+      <div class="container">
+        <h2 class="section-title">Our Collections</h2>
+        <p class="section-subtitle">Select a category to browse exceptional spirits</p>
+        <div class="categories-grid" id="categories-grid"></div>
+      </div>
+    </section>
+
+    <section class="featured-section">
+      <div class="container">
+        <h2 class="section-title">Popular Picks</h2>
+        <p class="section-subtitle">Top-rated spirits — add to cart instantly</p>
+        <div class="products-grid" id="featured-products"></div>
+      </div>
+    </section>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

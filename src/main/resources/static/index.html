@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LiquorLux — Sign In</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-wrapper auth-page">
+    <div class="auth-card">
+      <div class="auth-logo">
+        <h1>LiquorLux</h1>
+        <p>Premium Spirits &amp; Fine Liquor</p>
+      </div>
+
+      <div class="auth-tabs">
+        <button type="button" class="auth-tab active" id="tab-signin">Sign In</button>
+        <button type="button" class="auth-tab" id="tab-signup">Sign Up</button>
+      </div>
+
+      <form id="signin-form" class="auth-form active">
+        <div class="form-group">
+          <label class="form-label" for="signin-identifier">Email or Phone</label>
+          <input type="text" id="signin-identifier" class="form-input" placeholder="you@email.com or +91 98765 43210" autocomplete="username" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="signin-password">Password</label>
+          <input type="password" id="signin-password" class="form-input" placeholder="Enter your password" autocomplete="current-password" required>
+        </div>
+        <p class="form-error" id="signin-error"></p>
+        <button type="submit" class="btn btn-primary btn-block" id="signin-btn">Sign In</button>
+      </form>
+
+      <!-- OTP Verification Step (shown after password is validated) -->
+      <form id="otp-form" class="auth-form">
+        <div class="otp-header">
+          <button type="button" class="btn-back" id="otp-back-btn" aria-label="Back to login">← Back</button>
+          <h2 class="otp-title">Verify OTP</h2>
+        </div>
+        <p class="otp-info" id="otp-info">Enter the 6-digit code sent to your email and phone.</p>
+        <p class="otp-destinations" id="otp-destinations"></p>
+        <div class="otp-display-box" id="otp-display-box" style="display:none">
+          <p class="otp-display-label">Your OTP Code</p>
+          <div class="otp-code-large" id="otp-code-large">------</div>
+          <p class="otp-display-note">Valid for 5 minutes · Sent to your registered email &amp; phone</p>
+          <button type="button" class="btn btn-outline btn-sm" id="otp-autofill-btn">Auto-fill OTP</button>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="otp-input">One-Time Password</label>
+          <input type="text" id="otp-input" class="form-input otp-input" placeholder="000000"
+                 maxlength="6" pattern="[0-9]{6}" inputmode="numeric" autocomplete="one-time-code" required>
+        </div>
+        <p class="form-error" id="otp-error"></p>
+        <p class="otp-dev-hint" id="otp-dev-hint" style="display:none;"></p>
+        <button type="submit" class="btn btn-primary btn-block" id="otp-verify-btn">Verify &amp; Login</button>
+        <button type="button" class="btn btn-outline btn-block" id="otp-resend-btn">Resend OTP</button>
+      </form>
+
+      <form id="signup-form" class="auth-form">
+        <div class="form-group">
+          <label class="form-label" for="signup-email">Email</label>
+          <input type="email" id="signup-email" class="form-input" placeholder="you@email.com" autocomplete="email" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="signup-phone">Phone</label>
+          <input type="tel" id="signup-phone" class="form-input" placeholder="+91 98765 43210" autocomplete="tel" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="signup-password">Password</label>
+          <input type="password" id="signup-password" class="form-input" placeholder="Minimum 6 characters" autocomplete="new-password" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="signup-confirm">Confirm Password</label>
+          <input type="password" id="signup-confirm" class="form-input" placeholder="Re-enter password" autocomplete="new-password" required>
+        </div>
+        <p class="form-error" id="signup-error"></p>
+        <button type="submit" class="btn btn-primary btn-block" id="signup-btn">Create Account</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
